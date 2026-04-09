@@ -2,49 +2,48 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
   <title>Frontend Mentor | Stats preview card component</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  
 </head>
-<body class="bg-gray-200 flex items-center justify-center min-h-screen">
-<div class="bg-[#0a0f2c] w-[900px] p-10">
-  <div class="flex overflow-hidden">
-   <!-- LEFT SIDE -->
-         <!-- LEFT SIDE -->
-       <div class="p-10 text-white">
-<h1 class="text-2xl font-semibold leading-snug mb-4">Get <span class="text-[#63e]">insights</span>  that help your business grow.</h1>
+<body class="bg-[#090b1a] flex items-center justify-center min-h-screen p-6">
 
- <p class="text-gray-300 text-xs mb-8 leading-relaxed">Discover the benefits of data analytics and make better decisions regarding revenue, customer 
-  experience, and overall efficiency.</p>
-    <!-- STATS -->
-  <div class="flex gap-10">
-    <div>
-      <h2 class="text-lg font-bold">10k+ </h2>
-      <p class="text-[10px] text-gray-400 tracking-widest">companis</p>
+  <div class="bg-[#1b1938] flex flex-col-reverse lg:flex-row max-w-[400px] lg:max-w-[1110px] rounded-lg overflow-hidden">
+    
+    <div class="p-8 lg:p-16 lg:w-1/2 text-center lg:text-left">
+      <h1 class="text-3xl lg:text-4xl font-bold text-white mb-6 leading-tight">
+        Get <span class="text-[#aa5cdb]">insights</span> that help your business grow.
+      </h1>
+
+      <p class="text-[rgba(255,255,255,0.75)] text-base mb-10 leading-relaxed">
+        Discover the benefits of data analytics and make better decisions regarding revenue, customer 
+        experience, and overall efficiency.
+      </p>
+
+      <div class="flex flex-col lg:flex-row gap-8 lg:gap-16">
+        <div>
+          <h2 class="text-2xl font-bold text-white uppercase">10k+</h2>
+          <p class="text-[rgba(255,255,255,0.6)] text-xs tracking-widest uppercase mt-1">companies</p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-white uppercase">314</h2>
+          <p class="text-[rgba(255,255,255,0.6)] text-xs tracking-widest uppercase mt-1">templates</p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-white uppercase">12m+</h2>
+          <p class="text-[rgba(255,255,255,0.6)] text-xs tracking-widest uppercase mt-1">queries</p>
+        </div>
+      </div>
     </div>
-    <div>
-      <h2 class="text-lg font-bold">314</h2>
-      <p class="text-[10px] text-gray-400 tracking-widest">templates</p>
+
+    <div class="lg:w-1/2 relative bg-[#aa5cdb]">
+      <img src="image-header-desktop.jpg" 
+           alt="Stats header"
+           class="w-full h-full object-cover mix-blend-multiply opacity-75 min-h-[250px]">
     </div>
-    <div>
-      <h2 class="text-lg font-bold">12m+</h2>
-      <p class="text-[10px] text-gray-400 tracking-widest">queries</p>
-    </div>
+
   </div>
-</div>
-<!-- RIGHT SIDE -->
- <div class="relative h-full">
-  <img src="image-header-desktop.jpg" class="w-ful h-full object-cover brightness-75">
 
-  <!-- PURPLE OVERLAY -->
-   <div class="absolute inset-0 bg-m/70 mix-blend-multiply"></div>
- </div>
- </div>
- </div>
 </body>
 </html>
